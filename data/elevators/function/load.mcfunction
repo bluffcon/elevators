@@ -1,0 +1,1 @@
+scoreboard objectives add elevators.elevator_jumps custom:jump

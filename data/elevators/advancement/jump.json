@@ -1,0 +1,21 @@
+{
+    "criteria": {
+        "x": {
+            "trigger": "tick",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "entity_scores",
+                        "entity": "this",
+                        "scores": {
+                            "elevators.elevator_jumps": {"min": 1}
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "function": "elevators:jumped"
+    }
+}

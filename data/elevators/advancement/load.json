@@ -1,0 +1,10 @@
+{
+    "criteria": {
+        "x": {
+            "trigger": "tick"
+        }
+    },
+    "rewards": {
+        "function": "elevators:load"
+    }
+} 

@@ -1,0 +1,10 @@
+{
+    "pack": {
+        "description": [{"sprite": "block/piston_side", "atlas": "blocks","color":"white"}, " ", {"fallback":"Elevators", "color":"#af8d7a","underlined": true,"translate": "mcmeta.elevators.1"}, {"text":": ", "color":"#dddad7","underlined": false}, {"fallback":"Up and down!", "color":"#8f6d47","underlined": false,"translate": "mcmeta.elevators.2"}, {"text":" XXX","color": "#57575c"}, {"text":" | ","color":"#57575c","underlined": false},{"fallback":" by bluffcon", "color":"#cdcdd1","underlined": false,"translate": "mcmeta.elevators.3"}],
+        "min_format": [101,1],
+        "max_format": [101,1]
+    },
+    "info": {
+        "modrinth_project_id": "ZZZZ"
+    }
+}

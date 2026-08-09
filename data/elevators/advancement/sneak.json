@@ -1,0 +1,24 @@
+{
+    "criteria": {
+        "x": {
+            "trigger": "tick",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "flags": {
+                                "is_sneaking": true
+                            },
+                            "periodic_tick": 6
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "function": "elevators:valid_tick"
+    }
+}
