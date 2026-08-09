@@ -6,3 +6,5 @@ execute if block ~ ~1 ~ #elevators:level_connector run return run function eleva
 execute unless block ~ ~3 ~ air run return run kill @s
 execute unless block ~ ~4 ~ air run return run kill @s
 execute if block ~ ~1 ~ #elevators:under_elevator run return run function elevators:up/done
+
+execute unless block ~ ~1 ~ #elevators:level_connector run kill @s

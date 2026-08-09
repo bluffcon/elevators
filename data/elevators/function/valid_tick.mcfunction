@@ -1,7 +1,7 @@
 advancement revoke @s only elevators:sneak
 
 execute unless block ~ ~-1 ~ #elevators:under_elevator run return fail
-execute unless block ~ ~2.6 ~ piston run return fail
+execute unless block ~ ~2.6 ~ #elevators:above_elevator run return fail
  
 
 tag @s add elevators.feature.in_elevator
